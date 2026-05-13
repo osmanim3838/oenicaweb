@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oenica | Doğal Güzellik</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">OENICA</div>
+            <nav>
+                <ul>
+                    <li><a href="#">hakkında</a></li>
+                    <li><a href="#">İletişim</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+<main>
+    <section class="hero-split">
+        <div class="hero-text">
+            <span>OENICA | DOĞAL İÇERİK</span>
+            <h1>Üzümün Gücüyle Yenilenin</h1>
+            <p>Saf üzüm çekirdeği yağı ile formüle edilen saç bakım yağımızla tanışın. Doğallığın ve zarafetin tek bir damlada buluştuğu nokta.</p>
+        <a href="urun.html" style="
+    display: inline-block;
+    width: fit-content;       /* Kutu sadece yazı kadar yer kaplasın */
+    background-color: #333;   
+    color: white;             
+    padding: 15px 25px;       /* Yan boşlukları 40'tan 25'e düşürdüm */
+    text-decoration: none;    
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    letter-spacing: 1px;      
+    cursor: pointer;">
+    SİPARİŞ VER
+</a>
+        </div>
+        <div class="hero-image">
+            <img src="images/kapak.jpg" alt="Oenica Ürün" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+    </section>
+
+    <section class="video-info-split container" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 50px; padding: 80px 0;">
+        
+        <div class="video-wrapper-side" style="flex: 1; min-width: 300px; max-width: 400px; position: relative; margin: 0 auto;">
+            <video id="myVideo" autoplay muted loop playsinline style="width: 100%; border-radius: 20px; box-shadow: 0 20px 50px rgba(55, 115, 51, 0.4); display: block;">
+                <source src="images/video.mp4" type="video/mp4">
+            </video>
+            
+            <button id="muteBtn" type="button" style="position: absolute; bottom: 25px; right: 25px; width: 45px; height: 45px; border-radius: 50%; border: none; background: rgba(255,255,255,0.85); backdrop-filter: blur(5px); cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 15px rgba(0,0,0,0.2); z-index: 10;">
+                <svg id="muteIcon" viewBox="0 0 24 24" width="22" height="22" fill="#006039"><path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77zM3 9v6h4l5 5V4L7 9H3z"></path></svg>
+                <svg id="unmuteIcon" style="display:none;" viewBox="0 0 24 24" width="22" height="22" fill="#006039"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z"></path></svg>
+            </button>
+        </div>
+
+        <div class="info-list-side" style="flex: 1.3; min-width: 300px;">
+            <h2 style="font-family: 'Playfair Display', serif; font-size: 2.2rem; margin-bottom: 35px; color: #111;">Ürün Özellikleri</h2>
+            
+            <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 25px;">
+                <div style="width: 50px; height: 50px; background: #006039; color: white; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 1.5rem; clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); flex-shrink: 0;">1</div>
+                <p style="font-size: 1.1rem; color: #222; margin: 0; font-weight: 500;">Doğal içeriklerle zenginleştirilmiş, temiz formül.</p>
+            </div>
+
+            <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 25px;">
+                 <div style="width: 50px; height: 50px; background: #006039; color: white; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 1.5rem; clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); flex-shrink: 0;">2</div>
+                <p style="font-size: 1.1rem; color: #222; margin: 0; font-weight: 500;">Saç köklerini beslemeye ve güçlendirmeye yardımcı olur.</p>
+            </div>
+
+            <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 25px;">
+                 <div style="width: 50px; height: 50px; background: #006039; color: white; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 1.5rem; clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); flex-shrink: 0;">3</div>
+                <p style="font-size: 1.1rem; color: #222; margin: 0; font-weight: 500;">Hafif dokulu formül yağlı, ağır his bırakmaz.</p>
+            </div>
+            
+            <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 25px;">
+                 <div style="width: 50px; height: 50px; background: #006039; color: white; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 1.5rem; clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); flex-shrink: 0;">4</div>
+                <p style="font-size: 1.1rem; color: #222; margin: 0; font-weight: 500;">Tüm saç tipleriyle uyumlu.</p>
+            </div>
+            
+            <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 25px;">
+                 <div style="width: 50px; height: 50px; background: #006039; color: white; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 1.5rem; clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); flex-shrink: 0;">5</div>
+                <p style="font-size: 1.1rem; color: #222; margin: 0; font-weight: 500;">Kırılma ve yıpranmaya karşı saçı korumaya yardımcı olur.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-oenica-section container" style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 50px; padding: 60px 0 100px; border-top: 1px solid #eee;">
+        
+        <div class="why-oenica-content" style="flex: 1; min-width: 300px;">
+            <h2 style="font-family: 'Playfair Display', serif; font-size: 2.2rem; margin-bottom: 25px; color: #111;">Neden Oenica Saç Bakım Yağı?</h2>
+            <p style="margin-bottom: 30px; line-height: 1.6; color: #555;">
+                Oenica Saç Bakım Yağı, saç bakımında karmaşık rutinler yerine sade ama etkili bir yaklaşım sunmak için geliştirildi. Eksozom teknolojisinden ilham alan bakım anlayışıyla formüle edilen özel yapısı, saç köklerinin ve saç tellerinin ihtiyaç duyduğu bakımı hedefler.
+            </p>
+
+            <div style="margin-bottom: 20px; border-bottom: 1px solid #f5f5f5; padding-bottom: 15px;">
+                <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 5px; font-family: 'Montserrat', sans-serif;">Doğal İçerikler:</h3>
+                <p style="color: #666; font-size: 0.95rem;">Kimyasal katkı yok, sadece saf bitkisel bakım.</p>
+            </div>
+
+            <div style="margin-bottom: 20px; border-bottom: 1px solid #f5f5f5; padding-bottom: 15px;">
+                <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 5px; font-family: 'Montserrat', sans-serif;">Zengin Besleyici Formül:</h3>
+                <p style="color: #666; font-size: 0.95rem;">Saç köklerini derinlemesine besler, güçlendirir ve kırılmaları azaltır.</p>
+            </div>
+
+            <div style="background: #fcfcfc; padding: 20px; border-radius: 8px; border: 1px solid #eee; margin-top: 20px;">
+                <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 10px; font-family: 'Montserrat', sans-serif;">İçerik:</h3>
+                <p style="font-size: 0.9rem; color: #555; line-height: 1.6;">
+                    Tatlı badem yağı – Zeytinyağı – Susam yağı – Isırgan otu yaprağı ekstresi – Sinameki yaprağı ekstresi – Papaya çekirdeği yağı – Biberiye yağı – Yeşil çay tohumu yağı – Civanperçemi yağı – Lavanta yağı – Dulavratotu tohumu yağı – Buğday tohumu yağı – Ceviz yağı – Fındık yağı – Üzüm çekirdeği yağı – E vitamini.
+                </p>
+            </div>
+        </div>
+
+        <div class="why-oenica-image" style="flex: 1; min-width: 300px; max-width: 500px;">
+            <img src="images/model-sac.jpg" alt="Oenica Saç Bakım Yağı Kullanan Model" style="width: 100%; height: auto; display: block; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+        </div>
+
+    </section>
+</main>
+
+<script>
+    const video = document.getElementById('myVideo');
+    const btn = document.getElementById('muteBtn');
+    const muteIcon = document.getElementById('muteIcon');
+    const unmuteIcon = document.getElementById('unmuteIcon');
+
+    if (btn && video) {
+        btn.addEventListener('click', function() {
+            if (video.muted) {
+                video.muted = false;
+                muteIcon.style.display = "none";
+                unmuteIcon.style.display = "block";
+            } else {
+                video.muted = true;
+                muteIcon.style.display = "block";
+                unmuteIcon.style.display = "none";
+            }
+        });
+    }
+</script>
+<section style="background: #006039; padding: 100px 0; color: #fff; font-family: 'Montserrat', sans-serif;">
+    <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 60px;">
+        
+        <div style="flex: 1; min-width: 350px;">
+            <img src="images/model.jpg" alt="Oenica Bakım" style="width: 100%; border-radius: 10px; box-shadow: 0 20px 40px rgba(0,0,0,0.3); display: block;">
+        </div>
+
+        <div style="flex: 1.2; min-width: 350px;">
+            <h2 style="font-family: 'Montserrat', sans-serif; font-weight: 400; font-size: 32px; letter-spacing: 2px; margin-bottom: 30px; border-top: 1px solid rgba(255,255,255,0.3); padding-top: 20px;">
+                OENICA – DOĞADAN GELEN GÜÇ
+            </h2>
+            
+            <p style="font-size: 16px; line-height: 1.8; margin-bottom: 25px; color: rgba(255,255,255,0.9);">
+                Oenica, doğanın en saf özlerini saç bakımına taşıyan premium bir marka olarak doğdu. Tek ürünümüz Oenica Saç Bakım Yağı, zengin içerikleri sayesinde saç köklerini derinlemesine besler, güçlendirir ve doğal ışıltısını ortaya çıkarır.
+            </p>
+
+            <p style="font-size: 16px; line-height: 1.8; margin-bottom: 25px; color: rgba(255,255,255,0.9);">
+                Oenica Saç Bakım Yağı, modern saç bakım anlayışını doğadan gelen içeriklerle bir araya getirir. Eksozom teknolojisinden ilham alan formülü, saç bakımında daha dengeli ve bütüncül bir yaklaşım sunmayı hedefler.
+            </p>
+
+            <p style="font-size: 16px; line-height: 1.8; margin-bottom: 35px; color: rgba(255,255,255,0.9);">
+                Hafif ve hızlı emilen yapısı sayesinde saç tellerini ağırlaştırmadan bakım sağlar. Düzenli kullanımda saçların daha canlı, daha pürüzsüz ve daha sağlıklı bir görünüme kavuşmasına destek olur. Oenica, tek ürünle etkili ve sade bir saç bakım deneyimi arayanlar için tasarlanmıştır.
+            </p>
+
+            <a href="#" style="color: #fff; text-decoration: none; font-weight: 600; font-size: 16px; display: inline-flex; align-items: center; gap: 10px; border-bottom: 1px solid #fff; padding-bottom: 5px;">
+               <a href="urun.html" style="text-decoration: none; color: inherit;">
+    <div class="buton-stili">İNCELE</div>
+</a> <span style="font-size: 20px;"></span>
+            </a>
+        </div>
+
+    </div>
+</section>
+<div style="display: flex; justify-content: space-between; background-color: #ffffff; border: 1px solid #e0e0e0; border-radius: 8px; padding: 30px; margin: 40px auto; max-width: 1200px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); font-family: sans-serif; flex-wrap: wrap;">
+    
+    <div style="flex: 1; padding: 0 20px; border-right: 1px solid #e0e0e0; min-width: 200px; margin-bottom: 20px;">
+        <div style="margin-bottom: 15px;">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#1E7538" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                <line x1="12" y1="22.08" x2="12" y2="12"></line>
+            </svg>
+        </div>
+        <h3 style="font-size: 16px; font-weight: bold; color: #000; margin: 0 0 10px 0;">Ücretsiz Kargo</h3>
+        <p style="font-size: 13px; color: #666; line-height: 1.5; margin: 0;">Kredi kartı veya Havale/EFT ile yapılan ödemelerde kargo ücretsizdir.</p>
+    </div>
+
+    <div style="flex: 1; padding: 0 20px; border-right: 1px solid #e0e0e0; min-width: 200px; margin-bottom: 20px;">
+        <div style="margin-bottom: 15px;">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#1E7538" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 4v6h-6"></path>
+                <path d="M20.49 15a9 9 0 1 1 2.12-9.36L23 10"></path>
+            </svg>
+        </div>
+        <h3 style="font-size: 16px; font-weight: bold; color: #000; margin: 0 0 10px 0;">Alışveriş Yaptıkça Kazan</h3>
+        <p style="font-size: 13px; color: #666; line-height: 1.5; margin: 0;">Alışveriş yaptıkça kazanmaya devam et</p>
+    </div>
+
+    <div style="flex: 1; padding: 0 20px; border-right: 1px solid #e0e0e0; min-width: 200px; margin-bottom: 20px;">
+        <div style="margin-bottom: 15px;">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#1E7538" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+                <line x1="1" y1="10" x2="23" y2="10"></line>
+            </svg>
+        </div>
+        <h3 style="font-size: 16px; font-weight: bold; color: #000; margin: 0 0 10px 0;">Havale ile Ödemede %3 İndirim</h3>
+        <p style="font-size: 13px; color: #666; line-height: 1.5; margin: 0;">Havale ile yapacağın ödemelerde indirimi yakala</p>
+    </div>
+
+    <div style="flex: 1; padding: 0 20px; min-width: 200px; margin-bottom: 20px;">
+        <div style="margin-bottom: 15px;">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#1E7538" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+        </div>
+        <h3 style="font-size: 16px; font-weight: bold; color: #000; margin: 0 0 10px 0;">Canlı Destek</h3>
+        <p style="font-size: 13px; color: #666; line-height: 1.5; margin: 0;">Sizlere destek olmak için her zaman buradayız</p>
+    </div>
+
+</div>
+<footer style="background: #fff; border-top: 1px solid #eee; padding: 80px 0 30px; font-family: 'Montserrat', sans-serif; color: #555;">
+    <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 20px;">
+        
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px; margin-bottom: 60px;">
+            
+            <div style="flex: 1; min-width: 250px;">
+                <h3 style="font-family: 'Playfair Display', serif; font-size: 28px; color: #111; margin-bottom: 20px; letter-spacing: 1px;">OENICA</h3>
+                <p style="line-height: 1.7; margin-bottom: 25px;">Doğanın en saf mucizelerini, bilimin ışığında işleyerek saçlarınız için dönüştürücü bakım ritüelleri sunuyoruz.</p>
+                
+                <div style="display: flex; gap: 15px;">
+                    <a href="https://www.instagram.com/oenica.official?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" 
+                       target="_blank" 
+                       style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; background: #f5f5f5; border-radius: 50%; color: #006039; transition: 0.3s; text-decoration: none;">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    <a href="#" style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; background: #f5f5f5; border-radius: 50%; color: #006039; transition: 0.3s;"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                </div>
+            </div>
+
+            <div style="flex: 1; min-width: 200px;">
+                <h4 style="color: #111; font-size: 18px; margin-bottom: 25px; font-weight: 600;">OENICA</h4>
+                <ul style="list-style: none; padding: 0; margin: 0; line-height: 2.2;">
+                    <li><a href="#" style="color: #666; text-decoration: none;">Ana Sayfa</a></li>
+                    <li><a href="#" style="color: #666; text-decoration: none;">hakkımızda</a></li>
+                    <li><a href="#" style="color: #666; text-decoration: none;">İletişim</a></li>
+                </ul>
+            </div>
+
+            <div style="flex: 1; min-width: 250px;">
+                <h4 style="color: #111; font-size: 18px; margin-bottom: 25px; font-weight: 600;">İletişim</h4>
+                <ul style="list-style: none; padding: 0; margin: 0; line-height: 1.8;">
+                    <li style="display: flex; gap: 15px; margin-bottom: 20px;">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#006039" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        <span>Etiler Mah. Nispetiye Cad. No:12 Beşiktaş / İstanbul</span>
+                    </li>
+                    <li style="display: flex; gap: 15px; margin-bottom: 20px;">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#006039" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.05 12.05 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.05 12.05 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        <span>+90 (212) 123 45 67</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div style="flex: 1; min-width: 250px;">
+                <h4 style="color: #111; font-size: 18px; margin-bottom: 25px; font-weight: 600;">Bültene kaydol</h4>
+                <p style="line-height: 1.7; margin-bottom: 20px;">Yeniliklerden ve özel tekliflerden ilk siz haberdar olun.</p>
+                <form style="display: flex; gap: 10px;">
+                    <input type="email" placeholder="E-posta" style="flex: 1; padding: 12px; border: 1px solid #eee; border-radius: 4px; outline: none;">
+                    <button type="button" style="background: #006039; color: white; border: none; padding: 12px 15px; border-radius: 4px; cursor: pointer; font-weight: 600;">Abone Ol</button>
+                </form>
+            </div>
+
+        </div>
+        
+        <div style="border-top: 1px solid #eee; padding-top: 30px; text-align: center; font-size: 14px; color: #888;">
+            <p>© 2026 OENICA. Tüm hakları saklıdır.</p>
+        </div>
+
+    </div>
+</footer>
+</body>
+<style>html, body {
+    overflow-x: hidden; /* Yatay taşmayı engelle */
+    max-width: 100%;    /* Sayfa asla ekranı geçmesin */
+}</style>
+</html>

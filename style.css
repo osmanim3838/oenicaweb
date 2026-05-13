@@ -1,0 +1,637 @@
+img {
+    max-width: 100%; /* Resim asla içinde bulunduğu kutudan büyük olamaz */
+    height: auto;    /* Orantılı küçülür */
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html, body {
+    overflow-x: hidden; /* Yatay taşmayı engelle */
+    max-width: 100%;    /* Sayfa asla ekranı geçmesin */
+}
+/* Temel Sıfırlama */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #fcfaf8;
+    overflow-x: hidden;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Navigasyon / Header */
+header {
+    padding: 30px 0;
+    position: absolute;
+    width: 100%;
+    z-index: 10;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #8c7355;
+}
+
+/* Bölünmüş Ekran (Hero Section) */
+.hero-split {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+}
+
+.hero-text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 10%;
+    background-color: #f2e1d1; /* Soft toprak tonu */
+}
+
+.hero-text span {
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    color: #8c7355;
+    margin-bottom: 10px;
+}
+
+.hero-text h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    margin: 20px 0;
+    line-height: 1.2;
+}
+
+.hero-text p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 40px;
+    background: #333;
+    color: #fff;
+    text-decoration: none;
+    width: fit-content;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #555;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Mobil Uyumluluk */
+@media (max-width: 768px) {
+    .hero-split {
+        flex-direction: column-reverse;
+    }
+    .hero-text {
+        padding: 50px 5%;
+        text-align: center;
+        align-items: center;
+    }
+    .hero-text h1 {
+        font-size: 2.5rem;
+    }
+    .hero-image {
+        height: 50vh;
+    }
+}
+/* --- Nasıl Kullanılır Bölümü Tasarımı --- */
+.how-to-use {
+    padding: 100px 0;
+    display: flex;
+    gap: 60px;
+    align-items: center;
+    /* Mobilde sıralamayı değiştirmek için */
+}
+
+.how-to-video {
+    flex: 1;
+    height: fit-content;
+}
+
+.how-to-video video {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25); /* Daha yumuşak ve lüks bir gölge */
+    outline: none;
+    display: block; /* Tarayıcı uyumluluğu için */
+}
+
+.how-to-text {
+    flex: 1;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.section-desc {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+/* Adımlar (Steps) Stili */
+.step-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 25px;
+}
+
+.step-icon {
+    width: 45px; /* Biraz daha büyük */
+    height: 45px;
+    background-color: #f2e1d1;
+    color: #8c7355;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 1.3rem;
+    margin-right: 25px;
+    flex-shrink: 0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* İkonlara derinlik katalım */
+}
+
+.step-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.step-content p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #666;
+}
+
+/* Mobil Uyumluluk */
+@media (max-width: 992px) {
+    .how-to-use {
+        flex-direction: column-reverse; /* Videoyu metnin altına al */
+        padding: 60px 0;
+        text-align: center;
+    }
+    .how-to-text, .how-to-video {
+        width: 100%;
+    }
+    .section-title {
+        font-size: 2rem;
+    }
+    .step-item {
+        text-align: left; /* Adımları sola hizalı bırakalım, daha rahat okunur */
+        justify-content: center; /* Ortalamak istersen bunu açabilirsin */
+    }
+    .step-icon {
+        margin-right: 20px;
+    }
+    .custom-video {
+    width: 100%;
+    max-width: 350px; /* Videonun genişliğini buradan ayarlayabilirsin */
+    border-radius: 15px;
+    display: block;
+    margin: 20px auto;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    outline: none; /* Tıklandığında çıkan mavi çerçeveyi siler */
+}
+
+/* Tarayıcı kontrollerinin rengini veya stilini bazı tarayıcılarda bu şekilde sadeleştirebilirsin */
+video::-webkit-media-controls-enclosure {
+    border-radius: 15px;
+}
+/* --- Neden Oenica Bölümü Tasarımı (Görseldeki Gibi) --- */
+.why-oenica-section {
+    display: flex;
+    align-items: flex-start; /* İçerik ve resim üstten hizalansın */
+    justify-content: space-between;
+    gap: 60px; /* Metin ve resim arası boşluk */
+    padding: 60px 0; /* Üst ve alttan boşluk */
+    border-top: 3px solid #007a3d; /* Görseldeki yeşil üst kenarlık */
+    margin-top: 40px; /* Videodan sonraki boşluk */
+    background-color: #fff; /* Arka plan beyaz */
+}
+
+.why-oenica-content {
+    flex: 1; /* Metin alanı esnek olsun */
+}
+
+.why-oenica-content h2 {
+    font-family: 'Playfair Display', serif; /* Başlık fontu */
+    font-size: 2rem;
+    color: #000;
+    margin-bottom: 25px;
+}
+
+.intro-text {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #444;
+    margin-bottom: 30px;
+}
+
+.feature-block {
+    margin-bottom: 25px;
+}
+
+.feature-block h3 {
+    font-family: 'Montserrat', sans-serif; /* Alt başlık fontu */
+    font-size: 1.1rem;
+    font-weight: 700; /* Kalın */
+    color: #000;
+    margin-bottom: 10px;
+}
+
+.feature-block p {
+    font-size: 0.95rem;
+    color: #444;
+    line-height: 1.5;
+}
+
+.ingredients-block {
+    margin-top: 30px;
+}
+
+.ingredients-block h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 10px;
+}
+
+.ingredients-block p {
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+.why-oenica-image {
+    flex: 1; /* Resim alanı esnek olsun */
+    max-width: 500px; /* Resmin maksimum genişliği */
+}
+
+.why-oenica-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 5px; /* Hafif yuvarlatılmış köşeler */
+}
+
+/* Mobil Uyumluluk */
+@media (max-width: 992px) {
+    .why-oenica-section {
+        flex-direction: column; /* Mobilde alt alta geçsin */
+        gap: 40px;
+    }
+    .why-oenica-image {
+        max-width: 100%; /* Resim mobilde tam genişlik olsun */
+    }
+}
+/* Video Alanı Düzeni */
+.video-section {
+    padding: 60px 0 20px;
+    text-align: center;
+}
+
+/* Neden Oenica Bölümü */
+.why-oenica-section {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 60px 0 100px;
+    border-top: 1px solid #eee; /* İnce bir çizgi ile videodan ayıralım */
+    margin-top: 40px;
+}
+
+.why-oenica-content {
+    flex: 1; /* Yazı alanı */
+}
+
+.why-oenica-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    color: #111;
+}
+
+.intro-text {
+    margin-bottom: 30px;
+    line-height: 1.6;
+    color: #555;
+}
+
+.feature-block {
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #f9f9f9;
+}
+
+.feature-block h3, .ingredients-block h3 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 8px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.feature-block p, .ingredients-block p {
+    font-size: 0.95rem;
+    color: #666;
+    line-height: 1.5;
+}
+
+.ingredients-block {
+    background: #fcfcfc;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+    border: 1px solid #eee;
+}
+
+/* Model Resmi Alanı */
+.why-oenica-image {
+    flex: 1;
+    max-width: 500px;
+}
+
+.why-oenica-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+/* Mobil Uyumluluk */
+@media (max-width: 900px) {
+    .why-oenica-section {
+        flex-direction: column;
+    }
+    .why-oenica-image {
+        max-width: 100%;
+        margin-top: 30px;
+    }
+}
+.why-oenica-image {
+    max-width: 500px;
+}
+/* --- Hakkımızda Kolaj Bölümü Tasarımı --- */
+.about-us-collage {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px; /* İki taraf arasındaki boşluk */
+    padding: 100px 0;
+    background-color: #fff;
+}
+
+/* --- Sol Taraf: Metin Alanı --- */
+.about-text-content {
+    flex: 1;
+    max-width: 500px; /* Metnin çok yayılmasını engeller */
+}
+
+.about-text-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    color: #000;
+    margin-bottom: 25px;
+    line-height: 1.2;
+}
+
+.about-intro {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+/* Liste Tasarımı */
+.about-list {
+    list-style: none; /* Varsayılan noktaları kaldır */
+    padding: 0;
+    margin-bottom: 40px;
+}
+
+.about-list li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 15px;
+    color: #333;
+    font-weight: 500;
+}
+
+/* Listenin başındaki özel nokta işareti */
+.about-list li::before {
+    content: '•';
+    color: #000; /* Siyah nokta */
+    font-size: 1.5rem;
+    position: absolute;
+    left: 0;
+    top: -2px;
+}
+
+/* Alıntı Kutusu Tasarımı */
+.about-quote-box {
+    border-left: 4px solid #000; /* Soldaki kalın siyah çizgi */
+    padding-left: 20px;
+}
+
+.about-quote-box p {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 1.3rem;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.about-quote-box cite {
+    font-size: 0.9rem;
+    color: #777;
+    font-style: normal;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* --- Sağ Taraf: Resim Kolaj Alanı (En Önemli Kısım) --- */
+.about-image-collage {
+    flex: 1;
+    position: relative; /* İçindeki resimleri serbestçe yerleştirmek için */
+    height: 600px; /* Alanın toplam yüksekliği */
+}
+
+.about-image-collage img {
+    position: absolute;
+    object-fit: cover;
+}
+
+/* Arkadaki Büyük Resim */
+.img-back {
+    top: 0;
+    left: 0;
+    width: 75%;
+    height: 85%;
+    z-index: 1; /* Arkada kalsın */
+    border-radius: 4px;
+}
+
+/* Öndeki Küçük Resim */
+.img-front {
+    bottom: 0;
+    right: 0;
+    width: 55%;
+    height: 65%;
+    z-index: 2; /* Öne çıksın */
+    border: 12px solid #fff; /* Görseldeki kalın beyaz çerçeve */
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15); /* Derinlik gölgesi */
+    border-radius: 4px;
+}
+
+/* Mobil Uyumluluk */
+@media (max-width: 992px) {
+    .about-us-collage {
+        flex-direction: column;
+        padding: 60px 0;
+        gap: 50px;
+    }
+    
+    .about-image-collage {
+        width: 100%;
+        height: 450px; /* Mobilde yükseklik biraz azalsın */
+        margin-top: 30px;
+    }
+
+    .img-back { width: 85%; height: 85%; }
+    .img-front { width: 65%; height: 70%; border-width: 8px; }
+}
+/* Güven Bandı Genel Çerçeve */
+.guven-bandi {
+    display: flex; /* Yan yana dizmek için */
+    justify-content: space-between;
+    background-color: #ffffff; /* Beyaz arka plan */
+    border: 1px solid #e0e0e0; /* Etrafındaki ince gri çizgi */
+    border-radius: 8px; /* Köşeleri hafif yuvarlatma */
+    padding: 30px;
+    margin: 40px auto; /* Üstten/alttan boşluk bırakır, ortalar */
+    max-width: 1200px; /* Çok geniş ekranlarda yayılmasın diye sınır */
+    width: 90%; /* Mobilde kenarlardan taşmasın */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05); /* Çok hafif gölge */
+    font-family: sans-serif; /* Yazı tipi */
+}
+
+/* Her Bir Kutu Özellikleri */
+.guven-kutusu {
+    flex: 1; /* Hepsi eşit genişlikte olsun */
+    padding: 0 20px;
+    border-right: 1px solid #e0e0e0; /* Sağ taraflarına çizgi çek */
+    text-align: left;
+}
+
+/* Son kutunun sağındaki çizgiyi kaldır */
+.guven-kutusu:last-child {
+    border-right: none;
+}
+
+/* İkon Alanı */
+.ikon-alani {
+    margin-bottom: 15px;
+}
+
+/* Başlıklar */
+.guven-kutusu h3 {
+    font-size: 16px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 10px;
+}
+
+/* Açıklama Yazıları */
+.guven-kutusu p {
+    font-size: 13px;
+    color: #666; /* Gri renk */
+    line-height: 1.5;
+}
+
+/* --- MOBİL UYUMLULUK (Telefonda alt alta gelmesi için) --- */
+@media (max-width: 768px) {
+    .guven-bandi {
+        flex-direction: column; /* Alt alta diz */
+    }
+    
+    .guven-kutusu {
+        border-right: none; /* Yan çizgileri kaldır */
+        border-bottom: 1px solid #e0e0e0; /* Altına çizgi ekle */
+        padding: 20px 0;
+        text-align: center; /* Mobilde ortalı daha güzel durur */
+    }
+
+    .guven-kutusu:last-child {
+        border-bottom: none;
+    }
+}
+}
